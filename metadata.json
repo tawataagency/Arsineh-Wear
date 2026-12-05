@@ -1,0 +1,8 @@
+{
+  "name": "نیل‌شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نیل‌شاپ —فروش آنلاین انواع پوشاک زنانه و دخترانه، با تمرکز بر کراپ، تاپ، تیشرت، بلوز و لباس‌های روزمره، اسپرت و مطابق با ترندهای روز.\n",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

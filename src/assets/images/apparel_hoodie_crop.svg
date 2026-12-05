@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F5F5F6"/>
+  <ellipse cx="200" cy="348" rx="100" ry="12" fill="#E1E2E5"/>
+  <!-- Hood -->
+  <path d="M162 112c-8-28 8-54 38-54s46 26 38 54" fill="#464952" stroke="#2D3038" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M174 110c-2-18 8-34 26-34s28 16 26 34" fill="#373A42" stroke="#2D3038" stroke-width="2.5"/>
+  <!-- Hoodie Crop Body in heather charcoal -->
+  <path d="M150 108c-22 10-42 30-54 58l-24 88c-3 10 3 19 13 21l24 4c8 2 16-3 19-11l20-66v74c0 9 7 16 16 16h72c9 0 16-7 16-16v-74l20 66c3 8 11 13 19 11l24-4c10-2 16-11 13-21l-24-88c-12-28-32-48-54-58l-22-4c-8 14-18 20-28 20s-20-6-28-20l-22 4z" fill="#525660" stroke="#2D3038" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Kangaroo pocket -->
+  <path d="M166 212h68l10 42H156l10-42z" fill="#494D56" stroke="#2D3038" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Ribbed waist & cuffs -->
+  <rect x="148" y="266" width="104" height="24" rx="5" fill="#434750" stroke="#2D3038" stroke-width="2.5"/>
+  <path d="M77 244l34 7-4 16-34-7z" fill="#434750" stroke="#2D3038" stroke-width="2.5"/>
+  <path d="M323 244l-34 7 4 16 34-7z" fill="#434750" stroke="#2D3038" stroke-width="2.5"/>
+  <!-- Drawstrings -->
+  <path d="M188 124v46M212 124v46" stroke="#E5E7EB" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="188" cy="172" r="3" fill="#D1D5DB"/>
+  <circle cx="212" cy="172" r="3" fill="#D1D5DB"/>
+</svg>

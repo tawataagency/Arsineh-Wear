@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F4F6F8"/>
+  <ellipse cx="200" cy="350" rx="98" ry="12" fill="#DDE2E8"/>
+  <!-- Casual Indigo Denim Overshirt -->
+  <path d="M154 78c-22 10-44 26-56 54l-26 108c-2 10 4 19 14 21l22 5c9 2 17-4 19-12l19-78v134c0 10 8 18 18 18h72c10 0 18-8 18-18V176l19 78c2 8 10 14 19 12l22-5c10-2 16-11 14-21l-26-108c-12-28-34-44-56-54l-20-6c-8 14-18 22-26 22s-18-8-26-22l-20 6z" fill="#4B6B8C" stroke="#2F465E" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M174 72l26 24 26-24-12 34-14-10-14 10-12-34z" fill="#5B7DA0" stroke="#2F465E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Placket & Chest Pockets -->
+  <rect x="194" y="96" width="12" height="232" fill="#436180" stroke="#2F465E" stroke-width="2"/>
+  <path d="M154 148h32v34l-16 8-16-8v-34z" fill="#56789A" stroke="#2F465E" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M214 148h32v34l-16 8-16-8v-34z" fill="#56789A" stroke="#2F465E" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Cuffs -->
+  <path d="M77 232l35 8-4 18-35-8z" fill="#5B7DA0" stroke="#2F465E" stroke-width="2.5"/>
+  <path d="M323 232l-35 8 4 18 35-8z" fill="#5B7DA0" stroke="#2F465E" stroke-width="2.5"/>
+  <!-- Metallic denim snap buttons -->
+  <circle cx="200" cy="122" r="4" fill="#D4CFC7" stroke="#2F465E" stroke-width="1.5"/>
+  <circle cx="200" cy="162" r="4" fill="#D4CFC7" stroke="#2F465E" stroke-width="1.5"/>
+  <circle cx="200" cy="202" r="4" fill="#D4CFC7" stroke="#2F465E" stroke-width="1.5"/>
+  <circle cx="200" cy="242" r="4" fill="#D4CFC7" stroke="#2F465E" stroke-width="1.5"/>
+  <circle cx="200" cy="282" r="4" fill="#D4CFC7" stroke="#2F465E" stroke-width="1.5"/>
+  <circle cx="170" cy="160" r="3" fill="#D4CFC7"/>
+  <circle cx="230" cy="160" r="3" fill="#D4CFC7"/>
+</svg>
